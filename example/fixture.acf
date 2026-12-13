@@ -1,0 +1,38 @@
+"AppState"
+{
+    "appid"     "1391110"
+    "universe"      "1"
+    "name"      "Steam Linux Runtime 2.0 (soldier)"
+    "StateFlags"        "6"
+    "installdir"        "SteamLinuxRuntime_soldier"
+    "lastupdated"       "1793547808"
+    "LastPlayed"        "0"
+    "SizeOnDisk"        "677401998"
+    "StagingSize"       "0"
+    "buildid"       "26115965"
+    "LastOwner"     "76561198009366871"
+    "DownloadType"      "4"
+    "UpdateResult"      "0"
+    "BytesToDownload"       "5101200"
+    "BytesDownloaded"       "0"
+    "BytesToStage"      "0"
+    "BytesStaged"       "0"
+    "TargetBuildID"     "26572212"
+    "AutoUpdateBehavior"        "0"
+    "AllowOtherDownloadsWhileRunning"       "0"
+    "ScheduledAutoUpdate"       "1797835611"
+    "InstalledDepots"
+    {
+        "1391111"
+        {
+            "manifest"      "7982283169184995105"
+            "size"      "677401998"
+        }
+    }
+    "UserConfig"
+    {
+    }
+    "MountedConfig"
+    {
+    }
+}
